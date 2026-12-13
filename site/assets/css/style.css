@@ -394,7 +394,7 @@
       .channel svg { flex-shrink: 0; }
       .channel strong { display: block; font-size: 1rem; }
       .channel span { font-size: 0.88rem; color: var(--on-deep-muted); }
-      form { background: var(--surface); color: var(--ink); border-radius: var(--radius); padding: 30px; }
+      form { position: relative; background: var(--surface); color: var(--ink); border-radius: var(--radius); padding: 30px; }
       @media (max-width: 560px) { form { padding: 24px 20px; } }
       form h3 { margin: 0 0 6px; font-size: 1.25rem; font-weight: 800; }
       form .form-sub { margin: 0 0 22px; color: var(--muted); font-size: 0.94rem; }
@@ -402,7 +402,7 @@
       @media (max-width: 560px) { .field-row { grid-template-columns: 1fr; } }
       label { display: block; font-size: 0.85rem; font-weight: 700; margin-bottom: 14px; }
       label span { display: block; margin-bottom: 6px; }
-      input[type="text"], select, textarea {
+      input[type="text"], input[type="email"], input[type="tel"], input[type="number"], select, textarea {
         width: 100%; font: inherit; font-size: 0.97rem; color: var(--ink);
         background: var(--bg); border: 1px solid var(--line); border-radius: 10px; padding: 11px 13px;
       }
@@ -411,6 +411,18 @@
       .form-note { font-size: 0.85rem; color: var(--muted); margin: 12px 0 0; }
       .form-status { display: none; margin-top: 14px; background: var(--surface-2); border: 1px solid var(--line); border-radius: 10px; padding: 12px 14px; font-size: 0.92rem; }
       .form-status.show { display: block; }
+      .form-status.ok { border-color: var(--green); }
+      .form-status.err { border-color: var(--red); }
+      .opt { font-style: normal; font-weight: 500; color: var(--muted); }
+      .consent {
+        display: flex; gap: 10px; align-items: flex-start;
+        font-weight: 500; font-size: 0.9rem; line-height: 1.45;
+      }
+      .consent input { width: 1.15rem; height: 1.15rem; margin-top: 2px; flex-shrink: 0; accent-color: var(--green); }
+      .form-legal-link { margin: -4px 0 16px; font-size: 0.85rem; }
+      .form-legal-link a { color: var(--red); font-weight: 700; }
+      .hp-field { position: absolute; left: -10000px; top: auto; width: 1px; height: 1px; overflow: hidden; }
+      .form-submit:disabled { opacity: 0.65; cursor: progress; }
       .form-status textarea { margin-top: 10px; background: var(--surface); min-height: 90px; }
 
       footer { padding: 34px 0 40px; }
@@ -439,7 +451,7 @@
       #supreme, #black-candy, #proceso, #calendario { padding-top: 0; }
       .adv-cta { margin-top: 32px; }
       .form-submit { width: 100%; }
-      .form-email { width: 100%; margin-top: 10px; }
+      .form-fallback { width: 100%; margin-top: 10px; }
 
       
       .lang-toggle a {
@@ -468,3 +480,27 @@
       .cal-figure { margin: 0; border-radius: 24px; overflow: hidden; border: 1px solid var(--line); background: #fcf8f3; box-shadow: 0 10px 30px rgba(20,42,24,0.10); }
       .cal-figure img { display: block; width: 100%; height: auto; }
       @media (max-width: 560px) { .cal-figure { border-radius: 16px; } }
+
+      .admin-page { margin: 0; }
+      .admin-gate[hidden], #admin-tools[hidden], #admin-logout[hidden] { display: none !important; }
+      .admin-top {
+        display: flex; align-items: center; justify-content: space-between; gap: 16px;
+        padding: 18px 0; border-bottom: 1px solid var(--line);
+      }
+      .admin-top img { height: 40px; width: auto; }
+      .admin-main { padding: 28px 0 64px; }
+      .admin-main h1 { font-size: 1.7rem; margin: 0 0 8px; letter-spacing: -0.02em; }
+      .admin-lead { color: var(--muted); margin: 0 0 22px; }
+      .admin-gate, .admin-toolbar {
+        display: flex; flex-wrap: wrap; gap: 10px; align-items: end; margin-bottom: 18px;
+      }
+      .admin-gate label, .admin-toolbar label { margin: 0; min-width: 180px; }
+      .admin-status { min-height: 1.4rem; color: var(--muted); margin: 0 0 14px; }
+      .admin-table-wrap { overflow-x: auto; border: 1px solid var(--line); border-radius: 14px; background: var(--surface); }
+      .admin-table { width: 100%; border-collapse: collapse; font-size: 0.9rem; }
+      .admin-table th, .admin-table td { text-align: left; padding: 10px 12px; border-bottom: 1px solid var(--line); vertical-align: top; }
+      .admin-table th { font-size: 0.75rem; letter-spacing: 0.04em; text-transform: uppercase; color: var(--muted); background: var(--surface-2); }
+      .admin-table tr:last-child td { border-bottom: 0; }
+      .admin-table select { min-width: 9.5rem; }
+      .admin-msg { max-width: 240px; max-height: 6.5rem; overflow: auto; white-space: pre-wrap; color: var(--muted); }
+      .admin-empty { padding: 22px; color: var(--muted); }

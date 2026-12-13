@@ -1,4 +1,4 @@
-# Cabeceras de seguridad para Cloudflare Pages
+# Cabeceras de seguridad para el sitio estático (Workers Static Assets; también válidas en Pages)
 /*
   Strict-Transport-Security: max-age=31536000; includeSubDomains
   Content-Security-Policy: default-src 'self'; script-src 'self' 'sha256-OzpMlX5qDl0j9Y53tK6oAiuM44RcJo49dUFK8SXd/8k=' 'sha256-iM1edKtpwQecam4I5RnCf5/PjS2jVvIsoGe6MGWJ2Qs=' https://static.cloudflareinsights.com; style-src 'self' https://fonts.googleapis.com; font-src 'self' https://fonts.gstatic.com; img-src 'self' data:; connect-src 'self' https://cloudflareinsights.com; object-src 'none'; base-uri 'self'; form-action 'self'; frame-ancestors 'none'; upgrade-insecure-requests
@@ -26,3 +26,12 @@
 
 /assets/js/*
   Cache-Control: public, max-age=86400
+
+# El panel de consultas no debe cachearse ni indexarse
+/admin
+  Cache-Control: no-store
+  X-Robots-Tag: noindex
+
+/admin/*
+  Cache-Control: no-store
+  X-Robots-Tag: noindex

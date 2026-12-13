@@ -1,0 +1,9 @@
+# Local secrets for `wrangler dev`. Copy this file to `.dev.vars`.
+# `.dev.vars` is gitignored. Do not put a production token here.
+#
+#   cp .dev.vars.example .dev.vars
+#   # then replace the token, for example:
+#   # openssl rand -base64 32
+#
+# Production uses `npx wrangler secret put ADMIN_TOKEN`, not this file.
+ADMIN_TOKEN=local-dev-token-not-for-production
