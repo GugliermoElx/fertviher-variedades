@@ -1,0 +1,27 @@
+# Sistema operativo
+.DS_Store
+Thumbs.db
+desktop.ini
+
+# Editores
+.vscode/
+.idea/
+*.swp
+*~
+
+# Dependencias y herramientas locales
+node_modules/
+.venv/
+__pycache__/
+*.pyc
+
+# Cloudflare / Wrangler (nunca subir credenciales)
+.wrangler/
+.dev.vars
+.dev.vars.*
+.env
+.env.*
+
+# Salidas temporales
+*.log
+capturas/

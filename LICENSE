@@ -1,0 +1,44 @@
+MIT License
+
+Copyright (c) 2026 Fertviher España SL
+
+Permission is hereby granted, free of charge, to any person obtaining a copy
+of this software and associated documentation files (the "Software"), to deal
+in the Software without restriction, including without limitation the rights
+to use, copy, modify, merge, publish, distribute, sublicense, and/or sell
+copies of the Software, and to permit persons to whom the Software is
+furnished to do so, subject to the following conditions:
+
+The above copyright notice and this permission notice shall be included in all
+copies or substantial portions of the Software.
+
+THE SOFTWARE IS PROVIDED "AS IS", WITHOUT WARRANTY OF ANY KIND, EXPRESS OR
+IMPLIED, INCLUDING BUT NOT LIMITED TO THE WARRANTIES OF MERCHANTABILITY,
+FITNESS FOR A PARTICULAR PURPOSE AND NONINFRINGEMENT. IN NO EVENT SHALL THE
+AUTHORS OR COPYRIGHT HOLDERS BE LIABLE FOR ANY CLAIM, DAMAGES OR OTHER
+LIABILITY, WHETHER IN AN ACTION OF CONTRACT, TORT OR OTHERWISE, ARISING FROM,
+OUT OF OR IN CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS IN THE
+SOFTWARE.
+
+------------------------------------------------------------------------------
+
+EXCEPCIÓN / EXCEPTION
+
+La licencia MIT anterior se aplica únicamente al código: HTML, CSS, JavaScript
+y scripts de este repositorio.
+
+NO están cubiertos por la licencia MIT y quedan reservados todos los derechos
+(© Fertviher España SL, todos los derechos reservados):
+
+- Las fotografías e imágenes (assets/img/*, assets/og-share.jpg y demás imágenes).
+- Los logotipos, iconos de marca y el nombre "Fertviher" y "Viveros Hernandorena".
+- Los textos y contenidos sobre las variedades (descripciones, fichas técnicas,
+  calendarios de recolección, notas de prensa).
+
+Estos elementos se incluyen solo para que el sitio funcione y pueda consultarse;
+no se concede permiso para reutilizarlos.
+
+The MIT license above applies only to the code (HTML, CSS, JavaScript and
+scripts). Photographs, logos, brand names and the variety-related content
+(descriptions, technical sheets, harvest calendars, press material) are
+© Fertviher España SL, all rights reserved, and are not licensed for reuse.
