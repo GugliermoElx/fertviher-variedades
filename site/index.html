@@ -40,7 +40,7 @@
     <link rel="preconnect" href="https://fonts.googleapis.com" />
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
     <link href="https://fonts.googleapis.com/css2?family=Archivo:ital,wght@0,400;0,500;0,600;0,700;0,800;1,400&family=Newsreader:ital,opsz,wght@1,6..72,400;1,6..72,500&display=swap" rel="stylesheet" />
-    <link rel="stylesheet" href="assets/css/style.css?v=2" />
+    <link rel="stylesheet" href="assets/css/style.css?v=4" />
   </head>
   <body>
     <header>
@@ -211,7 +211,7 @@
                 </div>
                 <div class="var-actions">
                   <a class="btn btn-buy" href="https://www.hernandorena.com/productos/especies-y-variedades/granado/" target="_blank" rel="noopener"><span data-i18n="buy_supreme">Dónde adquirir planta</span><img width="305" height="256" class="buy-logo" src="assets/img/hernandorena.png" alt="Hernandorena" loading="lazy" decoding="async" /></a>
-                  <a class="btn btn-light" href="#/contacto" data-i18n="supreme_cta">Pedir información sobre Supreme</a>
+                  <a class="btn btn-light" href="#/contacto" data-variety="Granada Supreme" data-i18n="supreme_cta">Pedir información sobre Supreme</a>
                 </div>
               </div>
             </div>
@@ -289,7 +289,7 @@
                 </div>
                 <div class="var-actions">
                   <a class="btn btn-buy" href="https://www.hernandorena.com/productos/especies-y-variedades/granado/" target="_blank" rel="noopener"><span data-i18n="buy_candy">Dónde adquirir planta</span><img width="305" height="256" class="buy-logo" src="assets/img/hernandorena.png" alt="Hernandorena" loading="lazy" decoding="async" /></a>
-                  <a class="btn btn-light" href="#/contacto" data-i18n="candy_cta">Pedir información sobre Black Candy</a>
+                  <a class="btn btn-light" href="#/contacto" data-variety="Granada Black Candy R36" data-i18n="candy_cta">Pedir información sobre Black Candy</a>
                 </div>
                 <p class="candy-source"><span data-i18n="candy_source">Presentada en la prensa especializada:</span> <a href="https://www.freshplaza.com/north-america/article/9222125/sweet-black-pomegranate-black-candy-to-be-launched-soon/" target="_blank" rel="noopener">FreshPlaza</a></p>
             </div>
@@ -721,36 +721,80 @@
             </div>
           </div>
           <form id="contact-form" novalidate>
-            <h3 data-i18n="form_h">Prepara tu consulta</h3>
-            <p class="form-sub" data-i18n="form_sub">Rellena los datos y te preparamos el mensaje listo para enviar por Instagram o por correo.</p>
+            <h3 data-i18n="form_h">Solicita información de licencia</h3>
+            <p class="form-sub" data-i18n="form_sub">Cuéntanos quién eres y qué variedad te interesa. Guardamos la consulta y te confirmamos por correo.</p>
             <div class="field-row">
               <label>
                 <span data-i18n="form_name">Nombre</span>
-                <input type="text" id="f-name" autocomplete="name" />
+                <input type="text" id="f-name" name="name" autocomplete="name" maxlength="120" required />
               </label>
               <label>
                 <span data-i18n="form_company">Empresa</span>
-                <input type="text" id="f-company" autocomplete="organization" />
+                <input type="text" id="f-company" name="company" autocomplete="organization" maxlength="160" placeholder="Nombre o explotación" required />
+              </label>
+            </div>
+            <div class="field-row">
+              <label>
+                <span data-i18n="form_email">Correo</span>
+                <input type="email" id="f-email" name="email" autocomplete="email" maxlength="200" required />
+              </label>
+              <label>
+                <span data-i18n="form_phone">Teléfono <em class="opt" data-i18n="form_optional">(opcional)</em></span>
+                <input type="tel" id="f-phone" name="phone" autocomplete="tel" maxlength="40" />
+              </label>
+            </div>
+            <div class="field-row">
+              <label>
+                <span data-i18n="form_country">País</span>
+                <input type="text" id="f-country" name="country" autocomplete="country-name" maxlength="80" required />
+              </label>
+              <label>
+                <span data-i18n="form_hectares">Hectáreas de interés</span>
+                <input type="number" id="f-hectares" name="hectares" min="0" max="100000" step="0.01" inputmode="decimal" required />
+              </label>
+            </div>
+            <div class="field-row">
+              <label>
+                <span data-i18n="form_party">Tipo de interesado</span>
+                <select id="f-party" name="party_type" required>
+                  <option value="productor" data-i18n="party_productor">Productor</option>
+                  <option value="vivero" data-i18n="party_vivero">Vivero</option>
+                  <option value="comercializadora" data-i18n="party_comercializadora">Comercializadora</option>
+                  <option value="otro" data-i18n="party_otro">Otro</option>
+                </select>
+              </label>
+              <label>
+                <span data-i18n="form_variety">Variedad de interés</span>
+                <select id="f-variety" name="variety" required>
+                  <option value="Granada" data-i18n="opt_pom">Granada</option>
+                  <option value="Granada Supreme" data-i18n="opt_supreme">Granada Supreme</option>
+                  <option value="Granada Black Candy R36" data-i18n="opt_candy">Granada Black Candy R36</option>
+                  <option value="Almendra" data-i18n="opt_alm">Almendra</option>
+                  <option value="Cítricos" data-i18n="opt_cit">Cítricos</option>
+                  <option value="Otro" data-i18n="opt_other">Otro / varios</option>
+                </select>
               </label>
             </div>
             <label>
-              <span data-i18n="form_crop">Cultivo de interés</span>
-              <select id="f-crop">
-                <option value="Granada" data-i18n="opt_pom">Granada</option>
-                <option value="Granada Supreme" data-i18n="opt_supreme">Granada Supreme</option>
-                <option value="Granada Black Candy R36" data-i18n="opt_candy">Granada Black Candy R36</option>
-                <option value="Almendra" data-i18n="opt_alm">Almendra</option>
-                <option value="Cítricos" data-i18n="opt_cit">Cítricos</option>
-                <option value="Otro" data-i18n="opt_other">Otro / varios</option>
-              </select>
+              <span data-i18n="form_msg">Mensaje <em class="opt" data-i18n="form_optional">(opcional)</em></span>
+              <textarea id="f-msg" name="message" maxlength="4000"></textarea>
             </label>
-            <label>
-              <span data-i18n="form_msg">Mensaje</span>
-              <textarea id="f-msg"></textarea>
+            <label class="consent">
+              <input type="checkbox" id="f-consent" name="consent" value="yes" />
+              <span data-i18n="form_consent">Acepto que Fertviher España SL trate estos datos para responder a mi consulta de licencia y enviarme la confirmación y el seguimiento relacionado.</span>
             </label>
-            <button class="btn btn-red form-submit" type="submit" data-i18n="form_btn">Preparar mensaje y abrir Instagram</button>
-            <button class="btn btn-ghost form-email" type="button" id="form-email-btn" data-i18n="form_email_btn">Enviar la consulta por correo</button>
-            <p class="form-note" data-i18n="form_note">El mensaje se copia a tu portapapeles: solo tienes que pegarlo en el chat de @fertviher.</p>
+            <p class="form-legal-link"><a href="#/aviso-legal" data-i18n="form_legal_link">Ver el aviso legal</a></p>
+            <div class="hp-field" aria-hidden="true">
+              <label>
+                Sitio web
+                <input type="text" id="f-website" name="company_website" tabindex="-1" autocomplete="off" />
+              </label>
+            </div>
+            <input type="hidden" id="f-lang" name="language" value="es" />
+            <button class="btn btn-red form-submit" type="submit" data-i18n="form_btn">Enviar consulta</button>
+            <button class="btn btn-ghost form-fallback" type="button" id="form-ig-btn" data-i18n="form_ig_btn">O preparar el mensaje y abrir Instagram</button>
+            <button class="btn btn-ghost form-fallback" type="button" id="form-email-btn" data-i18n="form_email_btn">O enviar la consulta por correo</button>
+            <p class="form-note" data-i18n="form_note">La consulta se guarda y te escribimos a tu correo. Instagram y el correo siguen disponibles si lo prefieres.</p>
             <div class="form-status" id="form-status" role="status"></div>
           </form>
         </div>
@@ -787,8 +831,8 @@
           </div>
           <div class="legal-block">
             <h3 data-i18n="legal4_h">4. Protección de datos personales</h3>
-            <p data-i18n="legal4_p1">El responsable del tratamiento de los datos personales es Fertviher España SL (CIF B70641972). Este sitio web no almacena datos en ningún servidor: el formulario de contacto se limita a componer el mensaje en tu propio dispositivo para que lo envíes por correo electrónico o a través de Instagram.</p>
-            <p data-i18n="legal4_p2">Los datos que nos hagas llegar por esos canales se tratarán únicamente con la finalidad de atender tu consulta. Puedes ejercer tus derechos de acceso, rectificación, supresión, oposición, limitación del tratamiento y portabilidad escribiendo a fertvihersp@gmail.com, así como reclamar ante la Agencia Española de Protección de Datos (www.aepd.es) si consideras que el tratamiento no se ajusta a la normativa vigente.</p>
+            <p data-i18n="legal4_p1">El responsable del tratamiento es Fertviher España SL (CIF B70641972). Si envías el formulario de licencia, guardamos los datos que nos indicas —nombre, empresa, correo, teléfono si lo facilitas, país, hectáreas, tipo de interesado, variedad, mensaje e idioma— para responder a tu consulta, enviarte una confirmación y, mientras la consulta siga sin atender, un recordatorio a los 3 y a los 10 días. El almacenamiento lo presta Cloudflare (base de datos D1). La base del tratamiento es tu consentimiento, que puedes retirar cuando quieras.</p>
+            <p data-i18n="legal4_p2">Instagram, el correo electrónico, el teléfono y WhatsApp siguen disponibles. Lo que nos envíes por esos canales no pasa por el formulario y se trata solo para contestar a esa consulta. Puedes ejercer tus derechos de acceso, rectificación, supresión, oposición, limitación del tratamiento y portabilidad escribiendo a fertvihersp@gmail.com, y reclamar ante la Agencia Española de Protección de Datos (www.aepd.es) si consideras que el tratamiento no se ajusta a la normativa.</p>
           </div>
           <div class="legal-block">
             <h3 data-i18n="legal5_h">5. Cookies</h3>
@@ -833,6 +877,6 @@
       <button type="button" class="lb-btn lb-next" id="lb-next" aria-label="Siguiente / Next">›</button>
     </div>
 
-    <script src="assets/js/main.js" defer></script>
+    <script src="assets/js/main.js?v=4" defer></script>
   </body>
 </html>

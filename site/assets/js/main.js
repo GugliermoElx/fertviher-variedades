@@ -133,18 +133,32 @@ var I18N = {
           ch_whats_sub: "Escríbenos por WhatsApp",
           ch_loc_t: "Elche · Alicante · España",
           ch_loc_sub: "Sede y plantaciones",
-          form_email_btn: "Enviar la consulta por correo",
+          form_email_btn: "O enviar la consulta por correo",
+          form_ig_btn: "O preparar el mensaje y abrir Instagram",
           form_email_subject: "Consulta desde la web — Fertviher Variedades",
-          form_h: "Prepara tu consulta",
-          form_sub: "Rellena los datos y te preparamos el mensaje listo para enviar por Instagram o por correo.",
-          form_name: "Nombre", form_company: "Empresa", form_crop: "Cultivo de interés", form_msg: "Mensaje",
+          form_h: "Solicita información de licencia",
+          form_sub: "Cuéntanos quién eres y qué variedad te interesa. Guardamos la consulta y te confirmamos por correo.",
+          form_name: "Nombre", form_company: "Empresa", form_email: "Correo", form_phone: "Teléfono",
+          form_optional: "(opcional)", form_country: "País", form_hectares: "Hectáreas de interés",
+          form_party: "Tipo de interesado", form_variety: "Variedad de interés", form_msg: "Mensaje",
+          form_consent: "Acepto que Fertviher España SL trate estos datos para responder a mi consulta de licencia y enviarme la confirmación y el seguimiento relacionado.",
+          form_legal_link: "Ver el aviso legal",
+          party_productor: "Productor", party_vivero: "Vivero", party_comercializadora: "Comercializadora", party_otro: "Otro",
           opt_pom: "Granada", opt_supreme: "Granada Supreme", opt_candy: "Granada Black Candy R36", opt_alm: "Almendra", opt_cit: "Cítricos", opt_other: "Otro / varios",
-          form_btn: "Preparar mensaje y abrir Instagram",
-          form_note: "El mensaje se copia a tu portapapeles: solo tienes que pegarlo en el chat de @fertviher.",
-          msg_hello: "Hola, soy", msg_from: "de", msg_interest: "Me interesa información sobre vuestras variedades de", msg_zone: "Zona de cultivo:",
+          form_btn: "Enviar consulta",
+          form_note: "La consulta se guarda y te escribimos a tu correo. Instagram y el correo siguen disponibles si lo prefieres.",
+          msg_hello: "Hola, soy", msg_from: "de", msg_interest: "Me interesa información sobre vuestras variedades de",
+          msg_party: "Tipo de interesado:", msg_zone: "Zona y superficie:", msg_email: "Correo:", msg_phone: "Teléfono:",
           status_copied: "Mensaje copiado. Se ha abierto Instagram: pégalo en el chat de @fertviher.",
-          status_empty: "Escribe al menos tu nombre o un mensaje para poder preparar la consulta.",
+          status_empty: "Escribe al menos tu nombre, un correo o un mensaje para poder preparar la consulta.",
           status_manual: "No se pudo copiar automáticamente. Copia el mensaje desde aquí y pégalo en el chat de @fertviher:",
+          status_ok: "Consulta enviada. Te hemos escrito a tu correo con el resumen de la variedad y los siguientes pasos. Si no lo ves, revisa el correo no deseado.",
+          status_ok_email_failed: "Consulta registrada. No hemos podido enviar el correo de confirmación; puedes usar Instagram o el correo de abajo mientras tanto.",
+          status_invalid: "Revisa el formulario: nombre, empresa, correo, país, hectáreas, tipo de interesado y variedad son obligatorios.",
+          status_email: "El correo no parece válido.",
+          status_consent: "Necesitamos tu consentimiento para tratar la consulta.",
+          status_rate: "Ya hemos recibido una consulta con este correo hace un momento. Si no llega la confirmación, usa Instagram o el correo.",
+          status_network: "No se ha podido enviar ahora. Puedes usar Instagram o el correo, aquí abajo.",
           nav_legal: "Aviso legal",
           legal_h2: "Aviso <em>legal</em>",
           legal_p: "Información legal de este sitio web, titularidad de Fertviher España SL, en cumplimiento de la Ley 34/2002, de Servicios de la Sociedad de la Información y de Comercio Electrónico (LSSI-CE).",
@@ -156,8 +170,8 @@ var I18N = {
           legal3_h: "3. Propiedad intelectual e industrial",
           legal3_p: "Los contenidos de este sitio web —textos, fotografías, logotipos, marcas y demás elementos— son titularidad de Fertviher España SL o de terceros que han autorizado su uso, y están protegidos por la legislación sobre propiedad intelectual e industrial. No se permite su reproducción, distribución, comunicación pública o transformación sin la autorización expresa del titular, salvo en los casos permitidos por la ley.",
           legal4_h: "4. Protección de datos personales",
-          legal4_p1: "El responsable del tratamiento de los datos personales es Fertviher España SL (CIF B70641972). Este sitio web no almacena datos en ningún servidor: el formulario de contacto se limita a componer el mensaje en tu propio dispositivo para que lo envíes por correo electrónico o a través de Instagram.",
-          legal4_p2: "Los datos que nos hagas llegar por esos canales se tratarán únicamente con la finalidad de atender tu consulta. Puedes ejercer tus derechos de acceso, rectificación, supresión, oposición, limitación del tratamiento y portabilidad escribiendo a fertvihersp@gmail.com, así como reclamar ante la Agencia Española de Protección de Datos (www.aepd.es) si consideras que el tratamiento no se ajusta a la normativa vigente.",
+          legal4_p1: "El responsable del tratamiento es Fertviher España SL (CIF B70641972). Si envías el formulario de licencia, guardamos los datos que nos indicas —nombre, empresa, correo, teléfono si lo facilitas, país, hectáreas, tipo de interesado, variedad, mensaje e idioma— para responder a tu consulta, enviarte una confirmación y, mientras la consulta siga sin atender, un recordatorio a los 3 y a los 10 días. El almacenamiento lo presta Cloudflare (base de datos D1). La base del tratamiento es tu consentimiento, que puedes retirar cuando quieras.",
+          legal4_p2: "Instagram, el correo electrónico, el teléfono y WhatsApp siguen disponibles. Lo que nos envíes por esos canales no pasa por el formulario y se trata solo para contestar a esa consulta. Puedes ejercer tus derechos de acceso, rectificación, supresión, oposición, limitación del tratamiento y portabilidad escribiendo a fertvihersp@gmail.com, y reclamar ante la Agencia Española de Protección de Datos (www.aepd.es) si consideras que el tratamiento no se ajusta a la normativa.",
           legal5_h: "5. Cookies",
           legal5_p: "Este sitio web no utiliza cookies propias ni de terceros con fines analíticos, publicitarios o de seguimiento, y no elabora perfiles de los usuarios. Únicamente se cargan recursos técnicos externos —las tipografías de Google Fonts— necesarios para la correcta visualización de las páginas.",
           legal6_h: "6. Legislación aplicable",
@@ -297,18 +311,32 @@ var I18N = {
           ch_whats_sub: "Message us on WhatsApp",
           ch_loc_t: "Elche · Alicante · Spain",
           ch_loc_sub: "Head office and plantations",
-          form_email_btn: "Send the enquiry by email",
+          form_email_btn: "Or send the enquiry by email",
+          form_ig_btn: "Or prepare the message and open Instagram",
           form_email_subject: "Enquiry from the website — Fertviher Variedades",
-          form_h: "Prepare your enquiry",
-          form_sub: "Fill in your details and we will draft the message, ready to send on Instagram or by email.",
-          form_name: "Name", form_company: "Company", form_crop: "Crop of interest", form_msg: "Message",
+          form_h: "Request licensing information",
+          form_sub: "Tell us who you are and which variety you are interested in. We store the enquiry and email you a confirmation.",
+          form_name: "Name", form_company: "Company", form_email: "Email", form_phone: "Phone",
+          form_optional: "(optional)", form_country: "Country", form_hectares: "Hectares of interest",
+          form_party: "Type of interested party", form_variety: "Variety of interest", form_msg: "Message",
+          form_consent: "I agree that Fertviher España SL may use these details to answer my licensing enquiry and to send the confirmation and related follow-up.",
+          form_legal_link: "Read the legal notice",
+          party_productor: "Grower", party_vivero: "Nursery", party_comercializadora: "Marketer", party_otro: "Other",
           opt_pom: "Pomegranate", opt_supreme: "Pomegranate Supreme", opt_candy: "Pomegranate Black Candy R36", opt_alm: "Almond", opt_cit: "Citrus", opt_other: "Other / several",
-          form_btn: "Prepare message & open Instagram",
-          form_note: "The message is copied to your clipboard: just paste it into the @fertviher chat.",
-          msg_hello: "Hello, I am", msg_from: "from", msg_interest: "I would like information about your varieties of", msg_zone: "Growing area:",
+          form_btn: "Send enquiry",
+          form_note: "The enquiry is stored and we email you a confirmation. Instagram and email remain available if you prefer.",
+          msg_hello: "Hello, I am", msg_from: "from", msg_interest: "I would like information about your varieties of",
+          msg_party: "Interested party:", msg_zone: "Location and hectares:", msg_email: "Email:", msg_phone: "Phone:",
           status_copied: "Message copied. Instagram has opened: paste it into the @fertviher chat.",
-          status_empty: "Please write at least your name or a message so we can prepare your enquiry.",
+          status_empty: "Please write at least your name, an email or a message so we can prepare your enquiry.",
           status_manual: "Automatic copying was not possible. Copy the message from here and paste it into the @fertviher chat:",
+          status_ok: "Enquiry sent. We have emailed you a summary of the variety and the next steps. If you do not see it, check your spam folder.",
+          status_ok_email_failed: "Enquiry saved. We could not send the confirmation email; you can use Instagram or the email button below in the meantime.",
+          status_invalid: "Please check the form: name, company, email, country, hectares, type of interested party and variety are required.",
+          status_email: "That email address does not look valid.",
+          status_consent: "We need your consent before we can handle the enquiry.",
+          status_rate: "We already received an enquiry from this email a moment ago. If the confirmation does not arrive, use Instagram or email.",
+          status_network: "The enquiry could not be sent just now. You can use Instagram or email, just below.",
           nav_legal: "Legal notice",
           legal_h2: "Legal <em>notice</em>",
           legal_p: "Legal information for this website, owned by Fertviher España SL, in compliance with Spanish Law 34/2002 on Information Society Services and Electronic Commerce (LSSI-CE).",
@@ -320,8 +348,8 @@ var I18N = {
           legal3_h: "3. Intellectual and industrial property",
           legal3_p: "The contents of this website —texts, photographs, logos, trademarks and other elements— belong to Fertviher España SL or to third parties who have authorised their use, and are protected by intellectual and industrial property law. Their reproduction, distribution, public communication or transformation is not permitted without the express authorisation of the owner, except in the cases allowed by law.",
           legal4_h: "4. Personal data protection",
-          legal4_p1: "The data controller for personal data is Fertviher España SL (CIF B70641972). This website does not store data on any server: the contact form merely composes the message on your own device so that you can send it by email or through Instagram.",
-          legal4_p2: "Any data you send us through those channels will be processed solely to answer your enquiry. You may exercise your rights of access, rectification, erasure, objection, restriction of processing and portability by writing to fertvihersp@gmail.com, and you may complain to the Spanish Data Protection Agency (www.aepd.es) if you consider that the processing does not comply with current regulations.",
+          legal4_p1: "The data controller is Fertviher España SL (CIF B70641972). If you submit the licensing form, we store the details you give us — name, company, email, phone if you provide it, country, hectares, type of interested party, variety, message and language — in order to answer your enquiry, send you a confirmation and, while the enquiry is still unanswered, a reminder at 3 days and at 10 days. Storage is provided by Cloudflare (D1 database). The legal basis is your consent, which you may withdraw at any time.",
+          legal4_p2: "Instagram, email, phone and WhatsApp remain available. Anything you send through those channels does not go through the form and is used only to answer that enquiry. You may exercise your rights of access, rectification, erasure, objection, restriction of processing and portability by writing to fertvihersp@gmail.com, and you may complain to the Spanish Data Protection Agency (www.aepd.es) if you consider that the processing does not comply with current regulations.",
           legal5_h: "5. Cookies",
           legal5_p: "This website does not use first-party or third-party cookies for analytics, advertising or tracking purposes, and does not build user profiles. The only external resources loaded are technical ones —the Google Fonts typefaces— needed to display the pages correctly.",
           legal6_h: "6. Applicable law",
@@ -405,73 +433,155 @@ var I18N = {
       window.addEventListener("hashchange", route);
       route();
 
-      document.getElementById("contact-form").addEventListener("submit", function (ev) {
-        ev.preventDefault();
-        var d = I18N[currentLang];
-        var name = document.getElementById("f-name").value.trim();
-        var company = document.getElementById("f-company").value.trim();
-        var crop = document.getElementById("f-crop").value;
-        var msg = document.getElementById("f-msg").value.trim();
+      function fieldValue(id) {
+        var el = document.getElementById(id);
+        return el ? el.value.trim() : "";
+      }
+      function selectedText(id) {
+        var el = document.getElementById(id);
+        if (!el || !el.options || el.selectedIndex < 0) return "";
+        return el.options[el.selectedIndex].text;
+      }
+      function showStatus(text, kind) {
         var status = document.getElementById("form-status");
-        if (!name && !msg) {
-          status.textContent = d.status_empty;
-          status.classList.add("show");
-          document.getElementById("f-name").focus();
-          return;
-        }
+        status.className = "form-status show" + (kind ? " " + kind : "");
+        status.textContent = text;
+      }
+      function composeFallback(d) {
+        var name = fieldValue("f-name");
+        var company = fieldValue("f-company");
+        var email = fieldValue("f-email");
+        var phone = fieldValue("f-phone");
+        var country = fieldValue("f-country");
+        var hectares = fieldValue("f-hectares");
+        var msg = fieldValue("f-msg");
         var lines = [];
         var hello = d.msg_hello;
         if (name) hello += " " + name;
         if (company) hello += " " + d.msg_from + " " + company;
         lines.push(hello + ".");
-        lines.push(d.msg_interest + " " + crop + ".");
+        lines.push(d.msg_interest + " " + selectedText("f-variety") + ".");
+        lines.push(d.msg_party + " " + selectedText("f-party") + ".");
+        var place = [];
+        if (country) place.push(country);
+        if (hectares) place.push(hectares + " ha");
+        if (place.length) lines.push(d.msg_zone + " " + place.join(" · ") + ".");
+        if (email) lines.push(d.msg_email + " " + email + ".");
+        if (phone) lines.push(d.msg_phone + " " + phone + ".");
         if (msg) lines.push(msg);
-        var text = lines.join("\n");
-        function showManual() {
-          status.innerHTML = "";
-          var p = document.createElement("p");
-          p.style.margin = "0";
-          p.textContent = d.status_manual;
-          var ta = document.createElement("textarea");
-          ta.readOnly = true;
-          ta.value = text;
-          status.appendChild(p);
-          status.appendChild(ta);
-          status.classList.add("show");
+        return { text: lines.join("\n"), name: name, email: email, msg: msg, variety: selectedText("f-variety") };
+      }
+      function showManual(d, text) {
+        var status = document.getElementById("form-status");
+        status.className = "form-status show";
+        status.textContent = "";
+        var p = document.createElement("p");
+        p.style.margin = "0";
+        p.textContent = d.status_manual;
+        var ta = document.createElement("textarea");
+        ta.readOnly = true;
+        ta.value = text;
+        status.appendChild(p);
+        status.appendChild(ta);
+      }
+      document.querySelectorAll("[data-variety]").forEach(function (link) {
+        link.addEventListener("click", function () {
+          var sel = document.getElementById("f-variety");
+          var value = link.getAttribute("data-variety");
+          if (sel && value) sel.value = value;
+        });
+      });
+      document.getElementById("contact-form").addEventListener("submit", function (ev) {
+        ev.preventDefault();
+        var d = I18N[currentLang];
+        var hectares = fieldValue("f-hectares");
+        var payload = {
+          name: fieldValue("f-name"),
+          company: fieldValue("f-company"),
+          email: fieldValue("f-email"),
+          phone: fieldValue("f-phone"),
+          country: fieldValue("f-country"),
+          hectares: hectares,
+          party_type: document.getElementById("f-party").value,
+          variety: document.getElementById("f-variety").value,
+          message: fieldValue("f-msg"),
+          language: currentLang === "en" ? "en" : "es",
+          consent: document.getElementById("f-consent").checked,
+          company_website: fieldValue("f-website")
+        };
+        if (!payload.name || !payload.company || !payload.email || !payload.country || hectares === "") {
+          showStatus(d.status_invalid, "err");
+          return;
+        }
+        if (!/^[^\s@]+@[^\s@]+\.[^\s@]+$/.test(payload.email)) {
+          showStatus(d.status_email, "err");
+          return;
+        }
+        if (!payload.consent) {
+          showStatus(d.status_consent, "err");
+          return;
+        }
+        var btn = document.querySelector("#contact-form .form-submit");
+        btn.disabled = true;
+        fetch("/api/leads", {
+          method: "POST",
+          headers: { "Content-Type": "application/json", "Accept": "application/json" },
+          body: JSON.stringify(payload)
+        }).then(function (res) {
+          return res.json().catch(function () { return {}; }).then(function (data) {
+            return { res: res, data: data };
+          });
+        }).then(function (out) {
+          if (out.res.status === 429) {
+            showStatus(d.status_rate, "err");
+            return;
+          }
+          if (!out.res.ok || !out.data.ok) {
+            var fields = out.data && out.data.fields ? out.data.fields : [];
+            if (out.res.status >= 500 || (out.data && out.data.error === "server")) showStatus(d.status_network, "err");
+            else if (fields.indexOf("email") !== -1) showStatus(d.status_email, "err");
+            else if (fields.indexOf("consent") !== -1) showStatus(d.status_consent, "err");
+            else showStatus(d.status_invalid, "err");
+            return;
+          }
+          showStatus(out.data.confirmation === "failed" ? d.status_ok_email_failed : d.status_ok, "ok");
+          document.getElementById("contact-form").reset();
+        }).catch(function () {
+          showStatus(d.status_network, "err");
+        }).then(function () {
+          btn.disabled = false;
+        });
+      });
+
+      document.getElementById("form-ig-btn").addEventListener("click", function () {
+        var d = I18N[currentLang];
+        var draft = composeFallback(d);
+        if (!draft.name && !draft.msg && !draft.email) {
+          showStatus(d.status_empty, "err");
+          document.getElementById("f-name").focus();
+          return;
+        }
+        function copied() {
+          showStatus(d.status_copied, "ok");
+          window.open("https://www.instagram.com/fertviher", "_blank", "noopener");
         }
         if (navigator.clipboard && navigator.clipboard.writeText) {
-          navigator.clipboard.writeText(text).then(function () {
-            status.textContent = d.status_copied;
-            status.classList.add("show");
-            window.open("https://www.instagram.com/fertviher", "_blank", "noopener");
-          }, showManual);
+          navigator.clipboard.writeText(draft.text).then(copied, function () { showManual(d, draft.text); });
         } else {
-          showManual();
+          showManual(d, draft.text);
         }
       });
 
       document.getElementById("form-email-btn").addEventListener("click", function () {
         var d = I18N[currentLang];
-        var name = document.getElementById("f-name").value.trim();
-        var company = document.getElementById("f-company").value.trim();
-        var crop = document.getElementById("f-crop").value;
-        var msg = document.getElementById("f-msg").value.trim();
-        if (!name && !msg) {
-          var st = document.getElementById("form-status");
-          st.textContent = d.status_empty;
-          st.classList.add("show");
+        var draft = composeFallback(d);
+        if (!draft.name && !draft.msg && !draft.email) {
+          showStatus(d.status_empty, "err");
           document.getElementById("f-name").focus();
           return;
         }
-        var lines = [];
-        var hello = d.msg_hello;
-        if (name) hello += " " + name;
-        if (company) hello += " " + d.msg_from + " " + company;
-        lines.push(hello + ".");
-        lines.push(d.msg_interest + " " + crop + ".");
-        if (msg) lines.push(msg);
-        var subject = encodeURIComponent(d.form_email_subject + " — " + crop);
-        var body = encodeURIComponent(lines.join("\n"));
+        var subject = encodeURIComponent(d.form_email_subject + " — " + draft.variety);
+        var body = encodeURIComponent(draft.text);
         var mailLink = document.createElement("a");
         mailLink.href = "mailto:fertvihersp@gmail.com?subject=" + subject + "&body=" + body;
         document.body.appendChild(mailLink);

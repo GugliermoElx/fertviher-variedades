@@ -1,0 +1,49 @@
+<!doctype html>
+<html lang="es">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover" />
+    <meta name="robots" content="noindex, nofollow" />
+    <meta name="referrer" content="no-referrer" />
+    <title>Consultas de licencia — Fertviher Variedades</title>
+    <link rel="icon" href="../favicon.ico" sizes="any" />
+    <link rel="stylesheet" href="../assets/css/style.css?v=4" />
+  </head>
+  <body class="admin-page">
+    <div class="wrap admin-top">
+      <a href="../#/inicio" aria-label="Fertviher Variedades"><img class="brand-logo" width="360" height="73" src="../assets/img/logo.png" alt="Fertviher" /></a>
+      <button type="button" class="btn btn-ghost" id="admin-logout" hidden>Salir</button>
+    </div>
+    <main class="wrap admin-main">
+      <h1>Consultas de licencia</h1>
+      <p class="admin-lead">Listado interno. El estado «nuevo» sigue recibiendo el recordatorio automático a los 3 y a los 10 días.</p>
+      <form id="admin-gate" class="admin-gate">
+        <label>
+          <span>Clave de acceso</span>
+          <input type="password" id="admin-token" autocomplete="current-password" />
+        </label>
+        <button class="btn btn-red" type="submit">Entrar</button>
+      </form>
+      <div id="admin-tools" hidden>
+        <div class="admin-toolbar">
+          <label>
+            <span>Estado</span>
+            <select id="admin-filter">
+              <option value="">Todos</option>
+              <option value="nuevo">Nuevo</option>
+              <option value="contactado">Contactado</option>
+              <option value="negociando">Negociando</option>
+              <option value="licenciado">Licenciado</option>
+              <option value="descartado">Descartado</option>
+            </select>
+          </label>
+          <button type="button" class="btn btn-ghost" id="admin-refresh">Actualizar</button>
+          <button type="button" class="btn btn-ghost" id="admin-csv">Descargar CSV</button>
+        </div>
+      </div>
+      <p class="admin-status" id="admin-status" role="status"></p>
+      <div id="admin-table"></div>
+    </main>
+    <script src="admin.js?v=4" defer></script>
+  </body>
+</html>

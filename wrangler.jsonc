@@ -1,0 +1,46 @@
+{
+  "$schema": "./node_modules/wrangler/config-schema.json",
+  "name": "fertviher-variedades",
+  "main": "worker/src/index.ts",
+  "compatibility_date": "2026-12-13",
+  // The custom domain is attached in the dashboard. Leave workers.dev off so a
+  // deploy does not publish a second public hostname.
+  "workers_dev": false,
+  "upload_source_maps": true,
+  "observability": {
+    "enabled": true,
+    "logs": { "enabled": true },
+    "traces": { "enabled": true },
+    // The admin token must never land in a query string. Redact them anyway.
+    "redact_query_string": true
+  },
+  "assets": {
+    "directory": "./site",
+    "binding": "ASSETS",
+    "html_handling": "auto-trailing-slash",
+    "not_found_handling": "404-page",
+    "run_worker_first": ["/api/*"]
+  },
+  "d1_databases": [
+    {
+      "binding": "DB",
+      "database_name": "fertviher-leads",
+      // Placeholder only. Replace it with the id printed by
+      // `wrangler d1 create fertviher-leads --location weur`
+      // before the first real deploy. Local `wrangler dev` does not use this id.
+      "database_id": "00000000-0000-4000-8000-000000000001",
+      "migrations_dir": "migrations"
+    }
+  ],
+  "send_email": [{ "name": "EMAIL" }],
+  "triggers": {
+    // 07:00 UTC every day: 08:00 in Elche in winter (CET) and 09:00 in summer (CEST).
+    "crons": ["0 7 * * *"]
+  },
+  "vars": {
+    "LEAD_NOTIFY_EMAIL": "fertvihersp@gmail.com",
+    "EMAIL_FROM": "variedades@fertviher.es",
+    "EMAIL_FROM_NAME": "Fertviher Variedades",
+    "SITE_URL": "https://variedades.fertviher.es"
+  }
+}
