@@ -1,7 +1,7 @@
 # Cabeceras de seguridad para Cloudflare Pages
 /*
   Strict-Transport-Security: max-age=31536000; includeSubDomains
-  Content-Security-Policy: default-src 'self'; script-src 'self' 'sha256-OzpMlX5qDl0j9Y53tK6oAiuM44RcJo49dUFK8SXd/8k=' 'sha256-iM1edKtpwQecam4I5RnCf5/PjS2jVvIsoGe6MGWJ2Qs=' https://static.cloudflareinsights.com; style-src 'self' https://fonts.googleapis.com; font-src 'self' https://fonts.gstatic.com; img-src 'self' data:; connect-src 'self' https://cloudflareinsights.com; object-src 'none'; base-uri 'self'; form-action 'self'; frame-ancestors 'none'; upgrade-insecure-requests
+  Content-Security-Policy: default-src 'self'; script-src 'self' 'sha256-GPtrZ+MPpYgtPUvg0lf8XQ+t21Tq5igPhv/Qgr9i89s=' 'sha256-KR3TouUlDoAUG7lytACX/zHoJnwNRgRpYMgLb5OaF9E=' 'sha256-OzpMlX5qDl0j9Y53tK6oAiuM44RcJo49dUFK8SXd/8k=' 'sha256-PzqWggV/uFQ7IzwL0qZkB0DAoMqovdy760atkoU7e2Q=' 'sha256-aKK0DsYuFjy5AHXXqb41ZnymIZgCxM+ZxEDmDjOZ1lc=' 'sha256-frqSUkZh8LMhF1t7HJpKnLV0gfe5+098WurSCDwQWYA=' 'sha256-heRVDYXwUeFSADeOGM0xyirhMKyMo8kmHhB+lfvFr78=' 'sha256-iM1edKtpwQecam4I5RnCf5/PjS2jVvIsoGe6MGWJ2Qs=' https://static.cloudflareinsights.com; style-src 'self' https://fonts.googleapis.com; font-src 'self' https://fonts.gstatic.com; img-src 'self' data:; connect-src 'self' https://cloudflareinsights.com; object-src 'none'; base-uri 'self'; form-action 'self'; frame-ancestors 'none'; upgrade-insecure-requests
   X-Frame-Options: DENY
   Referrer-Policy: strict-origin-when-cross-origin
   Permissions-Policy: accelerometer=(), camera=(), geolocation=(), gyroscope=(), magnetometer=(), microphone=(), payment=(), usb=()
@@ -19,6 +19,15 @@
 
 /favicon.ico
   Cache-Control: public, max-age=604800
+
+# Sitemap y robots: tipos MIME explícitos para que no se sirvan como HTML
+/sitemap.xml
+  Content-Type: application/xml; charset=utf-8
+  Cache-Control: public, max-age=3600
+
+/robots.txt
+  Content-Type: text/plain; charset=utf-8
+  Cache-Control: public, max-age=3600
 
 # CSS y JS: caché moderada (los nombres de archivo no cambian entre versiones)
 /assets/css/*

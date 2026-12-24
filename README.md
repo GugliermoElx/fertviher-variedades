@@ -8,6 +8,7 @@ Es un sitio estático, sin frameworks ni paso de compilación: HTML, CSS y JavaS
 
 - Bilingüe: español en `/` e inglés en `/en/`, con selector de idioma que conserva la sección.
 - Navegación por secciones con rutas `#/...` (inicio, variedades, fotografías, prensa, asesoramiento técnico, contacto, aviso legal).
+- Páginas propias e indexables, en español e inglés, para Granada Supreme, Black Candy R36 y el comparador de 73 variedades de granada.
 - Galería de fotografías con visor ampliado (lightbox).
 - Página 404 bilingüe, `robots.txt` y `sitemap.xml` con alternativas `hreflang`.
 - Datos estructurados (JSON-LD), etiquetas Open Graph y metadatos para compartir.
@@ -21,6 +22,12 @@ Es un sitio estático, sin frameworks ni paso de compilación: HTML, CSS y JavaS
 ├── site/                   # El sitio publicado (directorio de salida de Cloudflare Pages)
 │   ├── index.html          # Página principal (español)
 │   ├── en/index.html       # Página principal (inglés)
+│   ├── granada-supreme/    # Ficha indexable de Supreme (ES)
+│   ├── granada-black-candy-r36/
+│   ├── comparador-granada/ # Comparador de 73 variedades (ES)
+│   ├── en/pomegranate-supreme/
+│   ├── en/pomegranate-black-candy-r36/
+│   ├── en/pomegranate-comparator/
 │   ├── 404.html            # Página de error bilingüe
 │   ├── _headers            # Cabeceras HTTP para Cloudflare Pages (seguridad y caché)
 │   ├── robots.txt
@@ -29,6 +36,8 @@ Es un sitio estático, sin frameworks ni paso de compilación: HTML, CSS y JavaS
 │   └── assets/
 │       ├── css/style.css   # Estilos
 │       ├── js/main.js      # Navegación, idioma, galería y textos traducibles
+│       ├── js/comparator.js
+│       ├── js/page.js      # Menú de las páginas interiores
 │       ├── img/            # Fotografías, logotipos y gráficos
 │       ├── og-share.jpg    # Imagen para redes sociales
 │       └── favicon-*.png, apple-touch-icon.png
@@ -72,6 +81,8 @@ npx wrangler pages deploy site --project-name fertviher-variedades
 | Build command | *(vacío)* |
 | Build output directory | `site` |
 
+Cloudflare Pages sirve `sitemap.xml` y `robots.txt` como archivos estáticos. Hace falta `404.html` para que una ruta inexistente no vuelva a la portada (el comportamiento SPA que ahora mismo hace que `/sitemap.xml` devuelva HTML en producción). El directorio de salida del despliegue tiene que ser `site`.
+
 Si se cambian los datos estructurados JSON-LD de alguna página, hay que actualizar los hashes de la Content-Security-Policy:
 
 ```bash
@@ -93,6 +104,7 @@ Nota: Cloudflare Pages añade automáticamente el script de Cloudflare Web Analy
 Source code of [variedades.fertviher.es](https://variedades.fertviher.es), the website of **Fertviher España SL**, a Spanish company that breeds new plant varieties (pomegranate, almond and citrus) and licenses them. It is a static, dependency-free site (plain HTML, CSS and JavaScript) hosted on **Cloudflare Pages**, available in Spanish (`/`) and English (`/en/`).
 
 - **Run locally:** `python3 -m http.server 8080 --directory site`, or `npx wrangler pages dev site` to also apply `_headers` and `404.html`.
-- **Deploy:** `npx wrangler pages deploy site --project-name fertviher-variedades`, or connect this repository to Cloudflare Pages with no build command and `site` as the output directory.
+- **Indexable pages:** `/granada-supreme/`, `/granada-black-candy-r36/`, `/comparador-granada/` and the English counterparts under `/en/`.
+- **Deploy:** `npx wrangler pages deploy site --project-name fertviher-variedades`, or connect this repository to Cloudflare Pages with no build command and `site` as the output directory. Production today is a Direct Upload of an older single-file build, so `/sitemap.xml` still returns the homepage until this `site/` output is published.
 - **CSP hashes:** after editing the JSON-LD structured data, run `python3 scripts/update_csp.py --write`.
 - **License:** MIT for the code; photographs, logos, trademarks and variety-related content are © Fertviher España SL, all rights reserved.

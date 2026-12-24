@@ -12,4 +12,40 @@
     <xhtml:link rel="alternate" hreflang="en" href="https://variedades.fertviher.es/en/" />
     <xhtml:link rel="alternate" hreflang="x-default" href="https://variedades.fertviher.es/" />
   </url>
+  <url>
+    <loc>https://variedades.fertviher.es/granada-supreme/</loc>
+    <xhtml:link rel="alternate" hreflang="es" href="https://variedades.fertviher.es/granada-supreme/" />
+    <xhtml:link rel="alternate" hreflang="en" href="https://variedades.fertviher.es/en/pomegranate-supreme/" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://variedades.fertviher.es/granada-supreme/" />
+  </url>
+  <url>
+    <loc>https://variedades.fertviher.es/en/pomegranate-supreme/</loc>
+    <xhtml:link rel="alternate" hreflang="es" href="https://variedades.fertviher.es/granada-supreme/" />
+    <xhtml:link rel="alternate" hreflang="en" href="https://variedades.fertviher.es/en/pomegranate-supreme/" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://variedades.fertviher.es/granada-supreme/" />
+  </url>
+  <url>
+    <loc>https://variedades.fertviher.es/granada-black-candy-r36/</loc>
+    <xhtml:link rel="alternate" hreflang="es" href="https://variedades.fertviher.es/granada-black-candy-r36/" />
+    <xhtml:link rel="alternate" hreflang="en" href="https://variedades.fertviher.es/en/pomegranate-black-candy-r36/" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://variedades.fertviher.es/granada-black-candy-r36/" />
+  </url>
+  <url>
+    <loc>https://variedades.fertviher.es/en/pomegranate-black-candy-r36/</loc>
+    <xhtml:link rel="alternate" hreflang="es" href="https://variedades.fertviher.es/granada-black-candy-r36/" />
+    <xhtml:link rel="alternate" hreflang="en" href="https://variedades.fertviher.es/en/pomegranate-black-candy-r36/" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://variedades.fertviher.es/granada-black-candy-r36/" />
+  </url>
+  <url>
+    <loc>https://variedades.fertviher.es/comparador-granada/</loc>
+    <xhtml:link rel="alternate" hreflang="es" href="https://variedades.fertviher.es/comparador-granada/" />
+    <xhtml:link rel="alternate" hreflang="en" href="https://variedades.fertviher.es/en/pomegranate-comparator/" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://variedades.fertviher.es/comparador-granada/" />
+  </url>
+  <url>
+    <loc>https://variedades.fertviher.es/en/pomegranate-comparator/</loc>
+    <xhtml:link rel="alternate" hreflang="es" href="https://variedades.fertviher.es/comparador-granada/" />
+    <xhtml:link rel="alternate" hreflang="en" href="https://variedades.fertviher.es/en/pomegranate-comparator/" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://variedades.fertviher.es/comparador-granada/" />
+  </url>
 </urlset>
