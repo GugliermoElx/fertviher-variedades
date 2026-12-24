@@ -392,6 +392,27 @@ var I18N = {
       }
       function route() {
         var raw = location.hash.replace(/^#\/?/, "");
+        var dedicated = currentLang === "en"
+          ? {
+              "variedades/supreme": "/en/pomegranate-supreme/",
+              supreme: "/en/pomegranate-supreme/",
+              "variedades/black-candy": "/en/pomegranate-black-candy-r36/",
+              "black-candy": "/en/pomegranate-black-candy-r36/",
+              "variedades/comparador": "/en/pomegranate-comparator/",
+              comparador: "/en/pomegranate-comparator/"
+            }
+          : {
+              "variedades/supreme": "/granada-supreme/",
+              supreme: "/granada-supreme/",
+              "variedades/black-candy": "/granada-black-candy-r36/",
+              "black-candy": "/granada-black-candy-r36/",
+              "variedades/comparador": "/comparador-granada/",
+              comparador: "/comparador-granada/"
+            };
+        if (dedicated[raw]) {
+          location.replace(dedicated[raw]);
+          return;
+        }
         var parts = raw.split("/");
         var page = parts[0] || "inicio";
         var target = parts[1] || null;

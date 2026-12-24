@@ -17,12 +17,15 @@ import sys
 from pathlib import Path
 
 ROOT = Path(__file__).resolve().parent.parent / "site"
-PAGES = ["index.html", "en/index.html", "404.html"]
+
+
+def html_pages():
+    return sorted(p.relative_to(ROOT).as_posix() for p in ROOT.rglob("*.html"))
 
 
 def ld_hashes():
     hashes = set()
-    for page in PAGES:
+    for page in html_pages():
         html = (ROOT / page).read_text(encoding="utf-8")
         for block in re.findall(r'<script type="application/ld\+json">(.*?)</script>', html, re.S):
             digest = base64.b64encode(hashlib.sha256(block.encode("utf-8")).digest()).decode()
